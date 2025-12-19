@@ -8,5 +8,6 @@ create an executable?
 
 cleanup both files
 
+translate code comments to english
 
 
