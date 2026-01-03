@@ -10,4 +10,6 @@ cleanup both files
 
 translate code comments to english
 
+BIG issue - text written by hand is very sharp, not smooth like it should
+
 
